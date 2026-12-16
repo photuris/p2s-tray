@@ -1,0 +1,24 @@
+[package]
+name = "p2s-tray"
+license = "MIT"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100.0"
+publish = false
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "43cf61152dfef33c074ebe063853400f2c7001a5", features = ["native-file-dialog"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[patch.crates-io]
+winit = { git = "https://github.com/anomalyco/rune", rev = "43cf61152dfef33c074ebe063853400f2c7001a5" }
+sctk-adwaita = { git = "https://github.com/anomalyco/rune", rev = "43cf61152dfef33c074ebe063853400f2c7001a5" }
+parley_engine = { git = "https://github.com/anomalyco/rune", rev = "43cf61152dfef33c074ebe063853400f2c7001a5" }
+wgpu-hal = { git = "https://github.com/anomalyco/rune", rev = "43cf61152dfef33c074ebe063853400f2c7001a5" }
+naga = { git = "https://github.com/anomalyco/rune", rev = "43cf61152dfef33c074ebe063853400f2c7001a5" }
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+expect_used = "deny"
+unwrap_used = "deny"

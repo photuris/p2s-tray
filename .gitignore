@@ -1,0 +1,10 @@
+/target/
+/.overseer/
+.env
+*.xml
+*.ovpn
+profile.json
+*.pem
+*.key
+*.pfx
+*.p12

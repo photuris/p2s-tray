@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>P2S Tray</title>
+  <defs>
+    <linearGradient id="tile" x2=".38" y2="1">
+      <stop stop-color="#184292"/>
+      <stop offset=".55" stop-color="#0a2055"/>
+      <stop offset="1" stop-color="#06102e"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".3" y2="1">
+      <stop stop-color="#609bfa"/>
+      <stop offset="1" stop-color="#15295b"/>
+    </linearGradient>
+    <linearGradient id="shield" x1=".2" x2=".76" y2="1">
+      <stop stop-color="#7bffff"/>
+      <stop offset=".43" stop-color="#24ceff"/>
+      <stop offset="1" stop-color="#1864ff"/>
+    </linearGradient>
+    <linearGradient id="fold" x1=".75" x2=".2" y2="1">
+      <stop stop-color="#398aff"/>
+      <stop offset="1" stop-color="#1636cf"/>
+    </linearGradient>
+    <linearGradient id="glint" x2="1" y2=".2">
+      <stop stop-color="#d5ffff"/>
+      <stop offset="1" stop-color="#4ceaff"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="492" height="492" rx="119" fill="url(#tile)" stroke="url(#rim)" stroke-width="6"/>
+  <path fill="url(#shield)" d="M256 64 421 126v89c0 104-59 179-165 234C150 394 91 319 91 215v-89Z"/>
+  <path fill="url(#fold)" d="M421 126v89c0 104-59 179-165 234v-63l116-209Z"/>
+  <path fill="url(#glint)" d="m91 126 165-62 165 62-49 51-116-44-116 44Z"/>
+  <path fill="#081c4b" d="M140 177 256 133l116 44v38c0 71-36 124-116 171-80-47-116-100-116-171Z"/>
+  <path fill="#f2ffff" d="M256 187a43 43 0 0 1 21 81l12 54h-66l12-54a43 43 0 0 1 21-81Z"/>
+</svg>
